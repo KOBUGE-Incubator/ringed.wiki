@@ -1,4 +1,4 @@
-### NOTE, the following tutorial is not working in the current version of the game because the only level is hard-codded in the main scene. You can still do all of it, but you won't be able to test the map.
+### NOTE, the following tutorial is not working in the current version of the game because the only level is hard-coded in the main scene. You can still do all of it, but you won't be able to test the map.
 
 Making maps is pretty strait-forward, if you know how to use Godot. The whole process requires the combination of simple instancing spells and the base scene spell.
 
