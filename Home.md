@@ -1,1 +1,1 @@
-Welcome to the ringed wiki!
+Welcome to the Ringed wiki!
