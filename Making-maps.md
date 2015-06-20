@@ -7,7 +7,7 @@ To start creating the map, you should make a new scene. Do this from the "Scene-
 
 ![](http://snag.gy/3BavL.jpg).
 
-Right after you create it, you should add a "root" Node2D. (If you can't find the Add button, read the beginning of the next section, we will explain it a bit more there.) 
+Right after you create it, you should add a "root" Node2D named "Map". (If you can't find the Add button, read the beginning of the next section, we will explain it a bit more there.) 
 
 After you make it, add a couple of Node2D's to it, to help organise everything. Name the "Crates", "Trees" and "Misc" (or however you like, maybe even a some others, if it helps). 
 ![](http://snag.gy/3LQSA.jpg)
